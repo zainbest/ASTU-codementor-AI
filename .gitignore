@@ -19,3 +19,6 @@ data/raw/
 # Backup files
 *.backup
 *.before_grading_fix
+# Private deployment database
+chroma_backup*.zip
+chroma_export/
