@@ -1,19 +1,21 @@
-.env
 .venv/
 __pycache__/
 *.py[cod]
+.env
+.streamlit/secrets.toml
 .DS_Store
-storage/
-chroma_db/
-.pytest_cache/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.streamlit/secrets.toml
 
-# Course materials remain local; do not redistribute uploaded exam/course files.
+# Local databases
+storage/chroma/
+
+# Learning materials (keep locally)
 data/raw/
 
-# Local backups
+# Backup files
 *.backup
-*.before_*
-
-# Local reports and temporary extracted files
-reports/
-{data/
+*.before_grading_fix

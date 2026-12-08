@@ -1,0 +1,21 @@
+[
+  {
+    "subject": "cpp",
+    "files_seen": 56,
+    "extracted_page_or_slide_documents": 428,
+    "chunks_indexed": 479,
+    "unique_supported_source_files_seen": 54,
+    "skipped_count": 2,
+    "skipped": [
+      {
+        "file": "C++/ASTU EXCELLENCE CLUB FINAL.pptx",
+        "reason": "exact_duplicate_of:C++/ASTU EXCELLENCE CLUB FINAL (1).pptx"
+      },
+      {
+        "file": "C++/PART_2_POINTERS_Γö£ΓöÇΓöÇ_What_is_a_pointer_Why_use_it_Γö£ΓöÇΓöÇ_Pointer_syntax.pptx",
+        "reason": "exact_duplicate_of:C++/PART_2_POINTERS_Γö£ΓöÇΓöÇ_What_is_a_pointer_Why_use_it_Γö£ΓöÇΓöÇ_Pointer_syntax (2).pptx"
+      }
+    ],
+    "chroma_collection": "astucodementor_cpp"
+  }
+]

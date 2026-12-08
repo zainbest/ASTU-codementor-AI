@@ -1,0 +1,1940 @@
+[
+  {
+    "subject": "python",
+    "file": "py/2017 Python Mid Exam.pdf",
+    "ext": ".pdf",
+    "bytes": 1926469,
+    "pages_or_slides": 8,
+    "extracted_words": 8,
+    "status": "low_text",
+    "error": "",
+    "preview": "CamScanner CamScanner CamScanner CamScanner CamScanner CamScanner CamScanner CamScanner "
+  },
+  {
+    "subject": "python",
+    "file": "py/2017🐍 Python-FinalExam.pdf",
+    "ext": ".pdf",
+    "bytes": 2359623,
+    "pages_or_slides": 7,
+    "extracted_words": 7,
+    "status": "low_text",
+    "error": "",
+    "preview": "CamScanner CamScanner CamScanner CamScanner CamScanner CamScanner CamScanner "
+  },
+  {
+    "subject": "python",
+    "file": "py/File Reading.docx",
+    "ext": ".docx",
+    "bytes": 18109,
+    "pages_or_slides": 0,
+    "extracted_words": 786,
+    "status": "text",
+    "error": "",
+    "preview": "Python 2 – File Reading & Writing Final Exam Questions (Easy → Medium) 🔹 EASY LEVEL Q1. Write a Python 2 program to create a file named data.txt and write the text \"Hello Python\" into it. Answer: f = open(\"data.txt\", \"w\") f.write(\"Hello Python\") f.close() Q2. Write a program to read the contents of data.txt and display it on the screen. Answer: f = open(\"data.txt\", \"r\") print f.read() f.close() Q3. Write a program to write your name and ID into a"
+  },
+  {
+    "subject": "python",
+    "file": "py/File in C++ Answer.pdf",
+    "ext": ".pdf",
+    "bytes": 93475,
+    "pages_or_slides": 14,
+    "extracted_words": 2561,
+    "status": "text",
+    "error": "",
+    "preview": "Answer on FIle in C++ QUESTION 1 ANSWER Write a program that creates a file named \"hello.txt\" and writes the text \"Hello, World!\" into it. #include <iostream> #include <fstream> using namespace std; int main() { ofstream outFile(\"hello.txt\"); if (!outFile) { cerr << \"Error creating file!\" << endl; return 1; } outFile << \"Hello, World!\" << endl; outFile.close(); cout << \"File created successfully!\" << endl; return 0; } QUESTION 2 ANSWER Write a pr"
+  },
+  {
+    "subject": "python",
+    "file": "py/Hands-on python.pdf",
+    "ext": ".pdf",
+    "bytes": 892105,
+    "pages_or_slides": 139,
+    "extracted_words": 67438,
+    "status": "text",
+    "error": "",
+    "preview": "Hands-On Python A Tutorial Introduction for Beginners Python 3.1 Version Dr. Andrew N. Harrington Computer Science Department, Loyola University Chicago © Released under the Creative commons Attribution-Noncommercial-Share Alike 3.0 United States License http://creativecommons.org/licenses/by-nc-sa/3.0/us/ Contents Chapter 1. Beginning With Python 4 1.1. Context 4 1.2. The Python Interpreter and Idle, Part I 6 1.3. Whirlwind Introduction To Types"
+  },
+  {
+    "subject": "python",
+    "file": "py/Lecture 1.pdf",
+    "ext": ".pdf",
+    "bytes": 1091916,
+    "pages_or_slides": 34,
+    "extracted_words": 1442,
+    "status": "text",
+    "error": "",
+    "preview": "ASTU CSE 1061 Introduction to Computing Lecture 1 Fall 2015 Department of Computing The School of EE & Computing Adama Science & Technology University ASTU Goals of the course What is computation ? Computational thinking About Python 2D robot control Reading assignment: Chapter 1 of the textbook Learning programming with robots (You may download the PDF file on Hisnet site) OUTLINE ASTU Two-level goals - Building up a basis on ICT (Information an",
+    "duplicate_group": [
+      "py/Lecture 1.pdf",
+      "py/Lecture-1.pdf"
+    ]
+  },
+  {
+    "subject": "python",
+    "file": "py/Lecture-1.pdf",
+    "ext": ".pdf",
+    "bytes": 1091916,
+    "pages_or_slides": 34,
+    "extracted_words": 1442,
+    "status": "text",
+    "error": "",
+    "preview": "ASTU CSE 1061 Introduction to Computing Lecture 1 Fall 2015 Department of Computing The School of EE & Computing Adama Science & Technology University ASTU Goals of the course What is computation ? Computational thinking About Python 2D robot control Reading assignment: Chapter 1 of the textbook Learning programming with robots (You may download the PDF file on Hisnet site) OUTLINE ASTU Two-level goals - Building up a basis on ICT (Information an",
+    "duplicate_group": [
+      "py/Lecture 1.pdf",
+      "py/Lecture-1.pdf"
+    ]
+  },
+  {
+    "subject": "python",
+    "file": "py/Lecture-10.pdf",
+    "ext": ".pdf",
+    "bytes": 301250,
+    "pages_or_slides": 25,
+    "extracted_words": 973,
+    "status": "text",
+    "error": "",
+    "preview": "CCE20003 HGU CCE20003 PROGRAMMING I Lecture 10 Spring 2015 ICT Convergence Division School of Creative Convergence Education Handong Global University CCE20003 HGU OUTLINE Mutability of objects High order functions Graphics revisited Case study: sun animation CCE20003 HGU MUTABILITY OF OBJECTS An object has its state and actions. type state actions string characters, length count, find, strip Robot position, orientation. move, turn left, drop, pi"
+  },
+  {
+    "subject": "python",
+    "file": "py/Lecture-11.pdf",
+    "ext": ".pdf",
+    "bytes": 139515,
+    "pages_or_slides": 31,
+    "extracted_words": 1458,
+    "status": "text",
+    "error": "",
+    "preview": "CSE 1061 Introduction to Computing Lecture 11 Fall 2015 Department of Computing The School of EE & Computing Adama Science & Technology University ASTU Data structures (objects composed of another objects): Tuples (1, 3, 5, 7, 9) (“red”, “green”, “blue”) (777, “a lucky number”) Lists Dictionary Strings 2 ASTU OUTLINE Preview: tuples and strings Lists Summary: strings, tuples, lists Reading assignment Chapters 9 and 11 of the textbook 3 ASTU PREVI"
+  },
+  {
+    "subject": "python",
+    "file": "py/Lecture-12.pdf",
+    "ext": ".pdf",
+    "bytes": 237165,
+    "pages_or_slides": 22,
+    "extracted_words": 1316,
+    "status": "text",
+    "error": "",
+    "preview": "CCE20003 HGU CCE20003 PROGRAMMING I Lecture 12 Spring 2015 ICT Convergence Division School of Creative Convergence Education Handong Global University CCE20003 HGU OUTLINE 2010 Winter Olympic 2012 Memento game CCE20003 HGU 2010 WINTER OLYMPIC PROBLEM 26: Using a single list for the medals In the previous lecture, we used four lists to store the co untry names and their acquired medals. A more effective way is to store the entire medal information"
+  },
+  {
+    "subject": "python",
+    "file": "py/Lecture-13.pdf",
+    "ext": ".pdf",
+    "bytes": 88506,
+    "pages_or_slides": 30,
+    "extracted_words": 1266,
+    "status": "text",
+    "error": "",
+    "preview": "CCE20003 HGU CCE20003 PROGRAMMING I Lecture 13 Spring 2015 ICT Convergence Division School of Creative Convergence Education Handong Global University CCE20003 HGU OUTLINES Dictionaries Named parameters Files Formatting String methods Reading assignment: Chapter 13 of the textbook Sections 14.1~14.5 in Chapter 14 of the textbook CCE20003 HGU DICTIONARIES Given the name of a country(key), how can we know the medal information of this country(value"
+  },
+  {
+    "subject": "python",
+    "file": "py/Lecture-14.pdf",
+    "ext": ".pdf",
+    "bytes": 432643,
+    "pages_or_slides": 24,
+    "extracted_words": 1097,
+    "status": "text",
+    "error": "",
+    "preview": "CCE20003 PROGRAMMING I Lecture 14 Spring 2015 ICT Convergence Division Handong Global University OUTLINE More on photo processing Word play DSU patterns MORE ON PHOTO PROCESSING Collage: cut and paste def paste(canvas, img, x1, y1): w, h = img.size() for y in range(h): for x in range(w): canvas.set(x1 + x, y1 + y, img.get(x, y)) Reflecction 0 w-1 (x,y) (w-1-x, y) def reflection(img): w, h = img.size() for y in range(0,h) for x in range(0, w/2) pl"
+  },
+  {
+    "subject": "python",
+    "file": "py/Lecture-15.pdf",
+    "ext": ".pdf",
+    "bytes": 117028,
+    "pages_or_slides": 27,
+    "extracted_words": 1285,
+    "status": "text",
+    "error": "",
+    "preview": "CSE1061 ASTU CSE1061 Introduction to Computing Lecture 15 Fall 2015 Department of Computing The School of EE & Computing Adama Science and Technology University 1 CSE1061 ASTU OUTLINE Sorting in Python Selection sort Bubble sort Recursion 2 CSE1061 ASTU SORTING IN PYTHON Why sort and search ? 25 -50 % of computing time - Reporting - Updating - Inquiring In most Python implementations, the sorting algorithm ca lled Timsort( Tim Peters ,2002) is us"
+  },
+  {
+    "subject": "python",
+    "file": "py/Lecture-16.pdf",
+    "ext": ".pdf",
+    "bytes": 63462,
+    "pages_or_slides": 21,
+    "extracted_words": 1141,
+    "status": "text",
+    "error": "",
+    "preview": "CSE1061 Introduction to Computing Lecture 16 Fall 2015 Department of Computing The School of EE & Computing Adama Science and Technology University 1 OUTLINE Comparison functions Listing out palindromes Vegetable and fruit store COMPARISON FUNCTIONS PROBLEM 31: Sorting names Consider a list of names, L: N = [“Chris Terman”, “Tom Brady”, “Eric Grimson”, “Joseph Shin”, “Changbum Choi”] In each of the names in the list N, the first name appears befo"
+  },
+  {
+    "subject": "python",
+    "file": "py/Lecture-17.pdf",
+    "ext": ".pdf",
+    "bytes": 230067,
+    "pages_or_slides": 22,
+    "extracted_words": 1110,
+    "status": "text",
+    "error": "",
+    "preview": "ASTU CSE 1061 Introduction to Computing Lecture 17 Divide and conquer Binary search, Merge sort Fall 2015 Department of Computing The School of EE & Computing Adama Science & Technology University ASTU OUTLINE Divide and conquer Binary search Merge sort 2 ASTU DIVIDE AND CONQUER “Divide and conquer” is a strategy to solve a problem. Given a (hard) problem, it divides the problem into sub-p roblems, and solves the sub-problems independently, an d "
+  },
+  {
+    "subject": "python",
+    "file": "py/Lecture-18.pdf",
+    "ext": ".pdf",
+    "bytes": 151540,
+    "pages_or_slides": 22,
+    "extracted_words": 1030,
+    "status": "text",
+    "error": "",
+    "preview": "ASTU CSE 1061 Introduction to Computing Lecture 18 Data analysis, Data plotting Fall 2015 Department of Computing The School of EE & Computing Adama Science & Technology University ASTU OUTLINE • Data analysis • Data plotting 2 ASTU DATA ANALYSIS PROBLEM 1: ANALYSIS OF USD-KRW EXCHANGE RATES Text files, \"1994.txt\", \"1995. txt\", …… , and “2009.txt”, in a folder, “data” contain the daily USD-KRW exchange rates for 16 years from 1994 to 2009, respec"
+  },
+  {
+    "subject": "python",
+    "file": "py/Lecture-2.pdf",
+    "ext": ".pdf",
+    "bytes": 213237,
+    "pages_or_slides": 22,
+    "extracted_words": 903,
+    "status": "text",
+    "error": "",
+    "preview": "CSE 1061 – Lecture Introduction to Computing 1 ASTU CSE 1061 Introduction to Comp uting Lecture 2 + HW#1 Fall 2015 Department of Computing The School of EE & Computing Adama Science & Technology University CSE 1061 – Lecture Introduction to Computing 2 ASTU Read Sections 5~9 to do following tasks: Zigzag1* Hurdles1* Newspaper delivery Harvest1 Hurdles2 Harvest2* Harvest3 2D ROBOT CONTROL CSE 1061 – Lecture Introduction to Computing 3 ASTU INTERAC"
+  },
+  {
+    "subject": "python",
+    "file": "py/Lecture-3.pdf",
+    "ext": ".pdf",
+    "bytes": 399995,
+    "pages_or_slides": 30,
+    "extracted_words": 1097,
+    "status": "text",
+    "error": "",
+    "preview": "ASTU CSE 1061 Introduction to Computing Lecture 3 Week 2 Fall 2015 Department of Computing The School of EE & Computing Adama Science & Technology University ASTU Characteristics of Python Instruction set Arithmetic and logical operations +, -, *, /, and ** and, or, not Assignment Conditionals Iterations Input/output No pointers No declarations for defining expressions REVIEW ASTU A small grid-like 2D world Basic actions move (): moving one grid "
+  },
+  {
+    "subject": "python",
+    "file": "py/Lecture-4.pdf",
+    "ext": ".pdf",
+    "bytes": 175012,
+    "pages_or_slides": 18,
+    "extracted_words": 566,
+    "status": "text",
+    "error": "",
+    "preview": "ASTU CSE 1061 Introduction to Computing Lecture 4 + HW#2 Week 2 Fall 2015 Department of Computing The School of EE & Computing Adama Science & Technology University ASTU OUTLINE Conditionals While-loops Practice ASTU To check if there is a wall on the left, right, or front. hubo.front_is_clear() False hubo.left_is_clear() True hubo.right_is_clear() True ASTU create_world(avenues = 9, streets = 7) To create a grid ASTU PRACTICE Read sections 10~13"
+  },
+  {
+    "subject": "python",
+    "file": "py/Lecture-5.pdf",
+    "ext": ".pdf",
+    "bytes": 360487,
+    "pages_or_slides": 34,
+    "extracted_words": 1496,
+    "status": "text",
+    "error": "",
+    "preview": "ASTU CSE 1061 Introduction to Computin g Lecture 5 Fall 2015 Department of Computing The School of EE & Computing Adama Science & Technology University ASTU OUTLINE Review: what we have done Objects: Values and types Variables Operators and operands Expressions Case study: Photo Processing Reading assignment Chapter 3 of the textbook The lecture note for cs1media Download two image files, images and photos ASTU Characteristics of Python Instructi"
+  },
+  {
+    "subject": "python",
+    "file": "py/Lecture-6.pdf",
+    "ext": ".pdf",
+    "bytes": 799844,
+    "pages_or_slides": 40,
+    "extracted_words": 1651,
+    "status": "text",
+    "error": "",
+    "preview": "ASTU CSE 1061 Introduction to Computing Lecture 6 Fall 2015 Department of Computing The School of EE & Computing Adama Science & Technology University ASTU OUTLINE More practice through 2D robot control Conditional + while-loop Color conversion CSE 1061 Introduction to Computing 2 ASTU ASTU MORE PRACTICE(through 2D robot control) PROBLEM 14-1: RAIN1* It was a beautifully sunny day. Hubo is playing outside with fr iends. Suddenly, it started to ra"
+  },
+  {
+    "subject": "python",
+    "file": "py/Lecture-7.pdf",
+    "ext": ".pdf",
+    "bytes": 304475,
+    "pages_or_slides": 31,
+    "extracted_words": 1207,
+    "status": "text",
+    "error": "",
+    "preview": "ASTU CSE 1061 Introduction to Computing Lecture 7 Fall 2015 Department of Computing The School of EE & Computing Adama Science & Technology University ASTU OUTLINE Functions Built-in functions and modules User-defined functions Case study: Refining the pseudo coding !!: decomposi tion and abstraction Keyboard input Reading assignment Chapter 4 of the textbook Tutorial on cs1graphics(Chapter 3) http://www.cs1graphics.org/ ASTU FUNCTIONS The name f"
+  },
+  {
+    "subject": "python",
+    "file": "py/Lecture-8.pdf",
+    "ext": ".pdf",
+    "bytes": 157746,
+    "pages_or_slides": 23,
+    "extracted_words": 934,
+    "status": "text",
+    "error": "",
+    "preview": "ASTU CSE 1061 Introduction to Computing Lecture 8 Fall 2015 Science & Computing Engineering Program The School of EE & Computing Adama Science & Technology University ASTU OUTLINE Adding beepers Triangular inequality Drawing graphs ASTU ADDING BEEPERS PROBLEM 19: Adding Beepers* Given beepers in two rows of a 2D world, Hubo wants to colle ct the beepers in each column and put them at the place in the first row. Hubo should move back to the starti"
+  },
+  {
+    "subject": "python",
+    "file": "py/Lecture-9.pdf",
+    "ext": ".pdf",
+    "bytes": 212648,
+    "pages_or_slides": 30,
+    "extracted_words": 1343,
+    "status": "text",
+    "error": "",
+    "preview": "CCE20003 HGU CCE20003 PROGRAMMING I Lecture 9 Spring 2015 ICT Convergence Division School of Creative Convergence Education Handong Global University CCE20003 HGU OUTLINE Scope of a variable Modules Graphics CCE20003 HGU SCOPE OF A VARIABLE What will happen with this program? Unfortunately, it will be canceled ! Why ? Variable a is local but not global. A local variable a is undefined when it is used in the first print statement ! What does it me"
+  },
+  {
+    "subject": "python",
+    "file": "py/MID EXAMS_extracted/MID EXAMS/Mid_Exam_Answer_Sheet-1.pdf",
+    "ext": ".pdf",
+    "bytes": 258182,
+    "pages_or_slides": 7,
+    "extracted_words": 466,
+    "status": "text",
+    "error": "",
+    "preview": " 1 Introduction to Computing (CSE 1061) Mid-Exam Answers *All python programs were checked @ Tinsae-PC* Question #1 *Code 1(Left Aligned) *Code 2(Center Aligned) *Code 3(Right Aligned) 2 Question #2 from cs1robots import * load_world(\"./worlds/harvest4.wld\") hubo = Robot() hubo.set_trace(\"blue\") def turn_right(): for i in range(3): hubo.turn_left() def pick_and_move(): for i in range(5): while hubo.on_beeper(): hubo.pick_beeper() hubo.move() whil"
+  },
+  {
+    "subject": "python",
+    "file": "py/MID EXAMS_extracted/MID EXAMS/mid/IMG_4050-1.JPG",
+    "ext": ".jpg",
+    "bytes": 1643959,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": "",
+    "duplicate_group": [
+      "py/MID EXAMS_extracted/MID EXAMS/mid/IMG_4050-1.JPG",
+      "py/MID EXAMS_extracted/MID EXAMS/mid/IMG_4050.JPG"
+    ]
+  },
+  {
+    "subject": "python",
+    "file": "py/MID EXAMS_extracted/MID EXAMS/mid/IMG_4050.JPG",
+    "ext": ".jpg",
+    "bytes": 1643959,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": "",
+    "duplicate_group": [
+      "py/MID EXAMS_extracted/MID EXAMS/mid/IMG_4050-1.JPG",
+      "py/MID EXAMS_extracted/MID EXAMS/mid/IMG_4050.JPG"
+    ]
+  },
+  {
+    "subject": "python",
+    "file": "py/MID EXAMS_extracted/MID EXAMS/mid/IMG_4052-1.JPG",
+    "ext": ".jpg",
+    "bytes": 1492959,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": "",
+    "duplicate_group": [
+      "py/MID EXAMS_extracted/MID EXAMS/mid/IMG_4052-1.JPG",
+      "py/MID EXAMS_extracted/MID EXAMS/mid/IMG_4052.JPG"
+    ]
+  },
+  {
+    "subject": "python",
+    "file": "py/MID EXAMS_extracted/MID EXAMS/mid/IMG_4052.JPG",
+    "ext": ".jpg",
+    "bytes": 1492959,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": "",
+    "duplicate_group": [
+      "py/MID EXAMS_extracted/MID EXAMS/mid/IMG_4052-1.JPG",
+      "py/MID EXAMS_extracted/MID EXAMS/mid/IMG_4052.JPG"
+    ]
+  },
+  {
+    "subject": "python",
+    "file": "py/MID EXAMS_extracted/MID EXAMS/mid/IMG_4053-1.JPG",
+    "ext": ".jpg",
+    "bytes": 1829513,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": "",
+    "duplicate_group": [
+      "py/MID EXAMS_extracted/MID EXAMS/mid/IMG_4053-1.JPG",
+      "py/MID EXAMS_extracted/MID EXAMS/mid/IMG_4053.JPG"
+    ]
+  },
+  {
+    "subject": "python",
+    "file": "py/MID EXAMS_extracted/MID EXAMS/mid/IMG_4053.JPG",
+    "ext": ".jpg",
+    "bytes": 1829513,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": "",
+    "duplicate_group": [
+      "py/MID EXAMS_extracted/MID EXAMS/mid/IMG_4053-1.JPG",
+      "py/MID EXAMS_extracted/MID EXAMS/mid/IMG_4053.JPG"
+    ]
+  },
+  {
+    "subject": "python",
+    "file": "py/MID EXAMS_extracted/MID EXAMS/mid/IMG_4054-1.JPG",
+    "ext": ".jpg",
+    "bytes": 1670064,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": "",
+    "duplicate_group": [
+      "py/MID EXAMS_extracted/MID EXAMS/mid/IMG_4054-1.JPG",
+      "py/MID EXAMS_extracted/MID EXAMS/mid/IMG_4054.JPG"
+    ]
+  },
+  {
+    "subject": "python",
+    "file": "py/MID EXAMS_extracted/MID EXAMS/mid/IMG_4054.JPG",
+    "ext": ".jpg",
+    "bytes": 1670064,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": "",
+    "duplicate_group": [
+      "py/MID EXAMS_extracted/MID EXAMS/mid/IMG_4054-1.JPG",
+      "py/MID EXAMS_extracted/MID EXAMS/mid/IMG_4054.JPG"
+    ]
+  },
+  {
+    "subject": "python",
+    "file": "py/MID EXAMS_extracted/MID EXAMS/mid/cc10.jpg",
+    "ext": ".jpg",
+    "bytes": 1740151,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "python",
+    "file": "py/MID EXAMS_extracted/MID EXAMS/mid/cc11.jpg",
+    "ext": ".jpg",
+    "bytes": 1643514,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "python",
+    "file": "py/MID EXAMS_extracted/MID EXAMS/mid/cc12.jpg",
+    "ext": ".jpg",
+    "bytes": 1785521,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "python",
+    "file": "py/MID EXAMS_extracted/MID EXAMS/mid/cc13.jpg",
+    "ext": ".jpg",
+    "bytes": 1505825,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "python",
+    "file": "py/MID EXAMS_extracted/MID EXAMS/mid/cc153.jpg",
+    "ext": ".jpg",
+    "bytes": 1869751,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "python",
+    "file": "py/MID EXAMS_extracted/MID EXAMS/mid/cc2.jpg",
+    "ext": ".jpg",
+    "bytes": 1624460,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "python",
+    "file": "py/MID EXAMS_extracted/MID EXAMS/mid/cc3.jpg",
+    "ext": ".jpg",
+    "bytes": 1660726,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "python",
+    "file": "py/MID EXAMS_extracted/MID EXAMS/mid/cc5.jpg",
+    "ext": ".jpg",
+    "bytes": 1768984,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "python",
+    "file": "py/MID EXAMS_extracted/MID EXAMS/mid/cc5r.jpg",
+    "ext": ".jpg",
+    "bytes": 1787145,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "python",
+    "file": "py/MID EXAMS_extracted/MID EXAMS/mid/cc6.jpg",
+    "ext": ".jpg",
+    "bytes": 1483983,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "python",
+    "file": "py/MID EXAMS_extracted/MID EXAMS/mid/cc7.jpg",
+    "ext": ".jpg",
+    "bytes": 1730768,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "python",
+    "file": "py/MID EXAMS_extracted/MID EXAMS/mid/cc9.jpg",
+    "ext": ".jpg",
+    "bytes": 1702518,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "python",
+    "file": "py/MID EXAMS_extracted/MID EXAMS/mid/cco.jpg",
+    "ext": ".jpg",
+    "bytes": 1669901,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "python",
+    "file": "py/MID EXAMS_extracted/MID EXAMS/mid/mid exam practice hijra 2011.pdf",
+    "ext": ".pdf",
+    "bytes": 631295,
+    "pages_or_slides": 3,
+    "extracted_words": 262,
+    "status": "text",
+    "error": "",
+    "preview": " Q1. (20 points) what is the output of the following program. x =10 y = 10 def calculate(a, b = 5, c = 3): global y x = y % b / a ** c + y / b y -= x return y print x, calculate(6) print y print calculate(3,6) Q2. (20 points) write a pseudo code, which moves a robot from the left to the right figure. Input data file Output of the program Q3. (20 points) write the output of the following code on the world figure on the next to this code. i) How ma",
+    "duplicate_group": [
+      "py/MID EXAMS_extracted/MID EXAMS/mid/mid exam practice hijra 2011.pdf",
+      "py/MID EXAMS_extracted/MID EXAMS/mid exam practice hijra 2011 (2).pdf",
+      "py/MID EXAMS_extracted/MID EXAMS/mid exam practice hijra 2011.pdf",
+      "py/Python Mid Exams  3 (@fresh_astu).pdf"
+    ]
+  },
+  {
+    "subject": "python",
+    "file": "py/MID EXAMS_extracted/MID EXAMS/mid exam practice hijra 2011 (2).pdf",
+    "ext": ".pdf",
+    "bytes": 631295,
+    "pages_or_slides": 3,
+    "extracted_words": 262,
+    "status": "text",
+    "error": "",
+    "preview": " Q1. (20 points) what is the output of the following program. x =10 y = 10 def calculate(a, b = 5, c = 3): global y x = y % b / a ** c + y / b y -= x return y print x, calculate(6) print y print calculate(3,6) Q2. (20 points) write a pseudo code, which moves a robot from the left to the right figure. Input data file Output of the program Q3. (20 points) write the output of the following code on the world figure on the next to this code. i) How ma",
+    "duplicate_group": [
+      "py/MID EXAMS_extracted/MID EXAMS/mid/mid exam practice hijra 2011.pdf",
+      "py/MID EXAMS_extracted/MID EXAMS/mid exam practice hijra 2011 (2).pdf",
+      "py/MID EXAMS_extracted/MID EXAMS/mid exam practice hijra 2011.pdf",
+      "py/Python Mid Exams  3 (@fresh_astu).pdf"
+    ]
+  },
+  {
+    "subject": "python",
+    "file": "py/MID EXAMS_extracted/MID EXAMS/mid exam practice hijra 2011.pdf",
+    "ext": ".pdf",
+    "bytes": 631295,
+    "pages_or_slides": 3,
+    "extracted_words": 262,
+    "status": "text",
+    "error": "",
+    "preview": " Q1. (20 points) what is the output of the following program. x =10 y = 10 def calculate(a, b = 5, c = 3): global y x = y % b / a ** c + y / b y -= x return y print x, calculate(6) print y print calculate(3,6) Q2. (20 points) write a pseudo code, which moves a robot from the left to the right figure. Input data file Output of the program Q3. (20 points) write the output of the following code on the world figure on the next to this code. i) How ma",
+    "duplicate_group": [
+      "py/MID EXAMS_extracted/MID EXAMS/mid/mid exam practice hijra 2011.pdf",
+      "py/MID EXAMS_extracted/MID EXAMS/mid exam practice hijra 2011 (2).pdf",
+      "py/MID EXAMS_extracted/MID EXAMS/mid exam practice hijra 2011.pdf",
+      "py/Python Mid Exams  3 (@fresh_astu).pdf"
+    ]
+  },
+  {
+    "subject": "python",
+    "file": "py/MID EXAMS_extracted/MID EXAMS/question for mid 2.pdf",
+    "ext": ".pdf",
+    "bytes": 684196,
+    "pages_or_slides": 3,
+    "extracted_words": 308,
+    "status": "text",
+    "error": "",
+    "preview": "1)What is the output of the following program? a=4 while a<9: print a, a+=1 else: print 'finished' 2)What is the output of the following program? def square(n): m=n*n return m def sub_square(x,y): return square(x) - square(y) print square(5) print square(square(3)) print sub_square(y=4 , x=6) f = square print f(7) print min(2, 3) 3) Write a python program to do the following the first figure is the original position of the robot and the second is"
+  },
+  {
+    "subject": "python",
+    "file": "py/MID EXAMS_extracted/MID EXAMS/question for mid3 .pdf",
+    "ext": ".pdf",
+    "bytes": 443678,
+    "pages_or_slides": 2,
+    "extracted_words": 313,
+    "status": "text",
+    "error": "",
+    "preview": "1.What will be the output of the following program? x = 0 y = 0 def incr(x): y = x + 1 return y incr(5) print x, y 2.What will be the output of the following program? numcalls = 0 def square(x): global numcalls numcalls = numcalls + 1 return x * x print square(5) print square(2*5) 3.What will be the output of the following program? x = 1 def f(): x = 2 return x print x print f() print x 4.What will be the output of the following program? x = 1 de"
+  },
+  {
+    "subject": "python",
+    "file": "py/MID EXAMS_extracted/MID EXAMS/questions for mid.pdf",
+    "ext": ".pdf",
+    "bytes": 269171,
+    "pages_or_slides": 3,
+    "extracted_words": 177,
+    "status": "text",
+    "error": "",
+    "preview": "1)What is the output of the following program? m=n=0 a,b=4,5 c,b=b,a def mid(): global c c=8 y=c*b-a%c x=a/b+c return x,y m,n=mid() print m+n print c 2)What is the output of the following program? def my_function(a): b=a-2 return b c=3 if c%1<2: d=my_function(5) print d 3)Write a python program to do the following the first figure is the original position of the robot and the second is the final position after the program is execute. Assume the w"
+  },
+  {
+    "subject": "python",
+    "file": "py/PYTHON.pdf",
+    "ext": ".pdf",
+    "bytes": 1316924,
+    "pages_or_slides": 208,
+    "extracted_words": 37696,
+    "status": "text",
+    "error": "",
+    "preview": " PYTHON: HIGH-LEVEL LANGUAGE Contents What is Python? .................................................................................................................................. 12 What can Python do? ..................................................................................................................... 12 Why Python? ............................................................................................................."
+  },
+  {
+    "subject": "python",
+    "file": "py/Python Data types questions.pdf",
+    "ext": ".pdf",
+    "bytes": 81496,
+    "pages_or_slides": 3,
+    "extracted_words": 458,
+    "status": "text",
+    "error": "",
+    "preview": "Data types and conversion in python questions by Bereket A. Strings (10 Questions) Write a Python program to count how many times 'a' appears in \"banana\" using a built-in function. Extract \"world\" from \"Hello world!\" using slicing. Convert \"python programming\" to uppercase and then to title case. Check if \"Data\" is present in \"Big Data Analytics\" using a string method. Replace all occurrences of 'o' with '0' in \"Hello World\". Split \"apple,banana,"
+  },
+  {
+    "subject": "python",
+    "file": "py/Python Mid Exams  3 (@fresh_astu).pdf",
+    "ext": ".pdf",
+    "bytes": 631295,
+    "pages_or_slides": 3,
+    "extracted_words": 262,
+    "status": "text",
+    "error": "",
+    "preview": " Q1. (20 points) what is the output of the following program. x =10 y = 10 def calculate(a, b = 5, c = 3): global y x = y % b / a ** c + y / b y -= x return y print x, calculate(6) print y print calculate(3,6) Q2. (20 points) write a pseudo code, which moves a robot from the left to the right figure. Input data file Output of the program Q3. (20 points) write the output of the following code on the world figure on the next to this code. i) How ma",
+    "duplicate_group": [
+      "py/MID EXAMS_extracted/MID EXAMS/mid/mid exam practice hijra 2011.pdf",
+      "py/MID EXAMS_extracted/MID EXAMS/mid exam practice hijra 2011 (2).pdf",
+      "py/MID EXAMS_extracted/MID EXAMS/mid exam practice hijra 2011.pdf",
+      "py/Python Mid Exams  3 (@fresh_astu).pdf"
+    ]
+  },
+  {
+    "subject": "python",
+    "file": "py/Python Mid Exams  I (@fresh_astu).pdf",
+    "ext": ".pdf",
+    "bytes": 2071976,
+    "pages_or_slides": 21,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "",
+    "preview": " "
+  },
+  {
+    "subject": "python",
+    "file": "py/Python-2008FinalExam.pdf",
+    "ext": ".pdf",
+    "bytes": 714469,
+    "pages_or_slides": 5,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "",
+    "preview": " "
+  },
+  {
+    "subject": "python",
+    "file": "py/Python-2009FinalExam.pdf",
+    "ext": ".pdf",
+    "bytes": 794689,
+    "pages_or_slides": 7,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "",
+    "preview": " "
+  },
+  {
+    "subject": "python",
+    "file": "py/Python-2009FinalExamAnswerKey.pdf",
+    "ext": ".pdf",
+    "bytes": 478557,
+    "pages_or_slides": 2,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "",
+    "preview": " "
+  },
+  {
+    "subject": "python",
+    "file": "py/PythonExercises.docx",
+    "ext": ".docx",
+    "bytes": 157685,
+    "pages_or_slides": 0,
+    "extracted_words": 406,
+    "status": "text",
+    "error": "",
+    "preview": "Understand the logic and write the output of the following code snippets before running. s = 'PYTHON' for i in range(len(s)): print(s[i:]) w = \"programing\" for i in range(0, len(w), 2): print(w[i].upper(),end='-') Items = [\"pen\", \"box\", \"pencil\", \"books\"] for item in items: if len(item) > 4: print(item[::-1]) else: print(item) s='code python is elegant' L=s.split()#converts the string to list L1=L[::-1]#reverses the list S1=' '.join(L1)#converts "
+  },
+  {
+    "subject": "python",
+    "file": "py/Pywsheet.docx",
+    "ext": ".docx",
+    "bytes": 23769,
+    "pages_or_slides": 0,
+    "extracted_words": 586,
+    "status": "text",
+    "error": "",
+    "preview": "What is the output of the following code fragments? L=[1,2,4,6,0] SL=sorted(L) print (L) Lst=[1,5,3,6,5,7] Write a code that deletes the second ‘5’ from the list.#Hint: use del L1=[3,5,7,8] L2=L1[:]#This creates a shallow copy of L1,same as L2=L1.copy(),modifying L2 doesn’t affect L1 L2.append(10) print( L1) compare L2=L1 list_1 = [\"a\", \"B\", \"C\"] list_2 = list_1 list_3 = list_2 list_1 = [\"b\", \"c\", \"d\"] list_2.append(3) print(len(list_1) list_1 = "
+  },
+  {
+    "subject": "python",
+    "file": "py/String Formatting.docx",
+    "ext": ".docx",
+    "bytes": 17990,
+    "pages_or_slides": 0,
+    "extracted_words": 999,
+    "status": "text",
+    "error": "",
+    "preview": "Python 2 – String Formatting (% operator) Final Exam Questions (Easy → Medium) 🔹 EASY LEVEL Q1. Write a Python 2 program to print your name and age using string formatting. Answer: name = \"Ali\" age = 20 print \"Name: %s, Age: %d\" % (name, age) Q2. Write a program to display an integer using %d. Answer: num = 15 print \"Number = %d\" % num Q3. Write a program to display a floating number using %f. Answer: pi = 3.14 print \"Value of pi = %f\" % pi Q4. W"
+  },
+  {
+    "subject": "python",
+    "file": "py/THINK PYTHON.pdf",
+    "ext": ".pdf",
+    "bytes": 843437,
+    "pages_or_slides": 240,
+    "extracted_words": 83347,
+    "status": "text",
+    "error": "",
+    "preview": "Think Python How to Think Like a Computer Scientist Version 2.0.16 Think Python How to Think Like a Computer Scientist Version 2.0.16 Allen Downey Green Tea Press Needham, Massachusetts Copyright © 2012 Allen Downey. Green Tea Press 9 Washburn Ave Needham MA 02492 Permission is granted to copy, distribute, and/or modify this document under the terms of the Creative Commons Attribution-NonCommercial 3.0 Unported License, which is available at http"
+  },
+  {
+    "subject": "python",
+    "file": "py/dictionary.docx",
+    "ext": ".docx",
+    "bytes": 14905,
+    "pages_or_slides": 0,
+    "extracted_words": 604,
+    "status": "text",
+    "error": "",
+    "preview": "Perfect 👍 Below are 20 Python 2 exam-style questions on DICTIONARY, designed for freshman level (easy → medium). 👉 Most questions require writing code, and all solutions use Python 2 syntax. 📘 Python 2 – Dictionary Final Exam Questions (Easy → Medium) 🔹 EASY LEVEL Q1. Create a dictionary named student that stores name, age, and department, then print it. Answer: student = {\"name\": \"Ali\", \"age\": 20, \"department\": \"CS\"} print student Q2. Write a pr"
+  },
+  {
+    "subject": "python",
+    "file": "py/python mid 2008.pdf",
+    "ext": ".pdf",
+    "bytes": 413891,
+    "pages_or_slides": 5,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "",
+    "preview": " "
+  },
+  {
+    "subject": "python",
+    "file": "py/python mid 2009.pdf",
+    "ext": ".pdf",
+    "bytes": 531571,
+    "pages_or_slides": 6,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "",
+    "preview": " "
+  },
+  {
+    "subject": "python",
+    "file": "py/python worksheet for finalexam.docx",
+    "ext": ".docx",
+    "bytes": 113725,
+    "pages_or_slides": 0,
+    "extracted_words": 631,
+    "status": "text",
+    "error": "",
+    "preview": "Work sheet for python In a company XYZ there are employees called commissioned-salaried employeewhich is paid their salary based on the fixed salary plus percent they sold. Suppose that there is a list which contains the name, sell,percentand fixed _salary of 6 employee in this company. The program uses a dictionary, where the key is the name of employee and value is a list containing sell and percent and Fixed_salary of employee, like this {“sei"
+  },
+  {
+    "subject": "python",
+    "file": "py/python-2008FinalExamAnswerKey.pdf",
+    "ext": ".pdf",
+    "bytes": 841312,
+    "pages_or_slides": 7,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "",
+    "preview": " "
+  },
+  {
+    "subject": "python",
+    "file": "py/recursion and quadratic.docx",
+    "ext": ".docx",
+    "bytes": 14624,
+    "pages_or_slides": 0,
+    "extracted_words": 373,
+    "status": "text",
+    "error": "",
+    "preview": "PART A: RECURSION (Basic – Python 2) Q1. Factorial using Recursion Write a Python 2 function to find the factorial of a number using recursion. Answer: def factorial(n): if n == 0 or n == 1: return 1 else: return n * factorial(n - 1) num = int(raw_input(\"Enter a number: \")) print factorial(num) Q2. Sum of Natural Numbers using Recursion Write a Python 2 function that returns the sum of first n natural numbers using recursion. Example: If n = 4, r"
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/2024 C++ mid exam.pdf",
+    "ext": ".pdf",
+    "bytes": 2307079,
+    "pages_or_slides": 5,
+    "extracted_words": 5,
+    "status": "low_text",
+    "error": "",
+    "preview": "CamScanner CamScanner CamScanner CamScanner CamScanner "
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/ASTU EXCELLENCE CLUB FINAL (1).pptx",
+    "ext": ".pptx",
+    "bytes": 163604,
+    "pages_or_slides": 35,
+    "extracted_words": 1596,
+    "status": "text",
+    "error": "",
+    "preview": "ASTU EXCELLENCE CLUB “Excellence is our standard; community is our strength” Part I: Multiple choice(1 pts) Q1.For a given integer array int a[size]; the statement a[size-1]++; will: A. Increment the array’s size by one B. Add one element at the end of the array C. It does nothing because it is illegal statement D. Increment the last value by one E. It produces index out of array bound error Answer: D Q2 In C++, out of range array index is what t",
+    "duplicate_group": [
+      "C++/ASTU EXCELLENCE CLUB FINAL (1).pptx",
+      "C++/ASTU EXCELLENCE CLUB FINAL.pptx"
+    ]
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/ASTU EXCELLENCE CLUB FINAL.pptx",
+    "ext": ".pptx",
+    "bytes": 163604,
+    "pages_or_slides": 35,
+    "extracted_words": 1596,
+    "status": "text",
+    "error": "",
+    "preview": "ASTU EXCELLENCE CLUB “Excellence is our standard; community is our strength” Part I: Multiple choice(1 pts) Q1.For a given integer array int a[size]; the statement a[size-1]++; will: A. Increment the array’s size by one B. Add one element at the end of the array C. It does nothing because it is illegal statement D. Increment the last value by one E. It produces index out of array bound error Answer: D Q2 In C++, out of range array index is what t",
+    "duplicate_group": [
+      "C++/ASTU EXCELLENCE CLUB FINAL (1).pptx",
+      "C++/ASTU EXCELLENCE CLUB FINAL.pptx"
+    ]
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/ASTU Excellence C++.pdf",
+    "ext": ".pdf",
+    "bytes": 192865,
+    "pages_or_slides": 70,
+    "extracted_words": 1650,
+    "status": "text",
+    "error": "",
+    "preview": "ASTU Excellence C++ Tutorial Printing Text to the Console What do we use in Python to print something to the console? print(“Hello World”) #include <iostream> using namespace std; int main() { cout << “Hello World”; } Can you print your name to the console using C++? Simple Data Types ❖Boolean ❖Integers ❖Floats ❖Strings What is Data? ❖Data is information that a program stores and processes. ❖But computers need to know what kind of data it is. ➢Ex"
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/Array C++ Answer.pdf",
+    "ext": ".pdf",
+    "bytes": 128697,
+    "pages_or_slides": 8,
+    "extracted_words": 1448,
+    "status": "text",
+    "error": "",
+    "preview": "Here are the answers to the 45 questions: Output Questions (15): 1.Output: 1 2 3 4 2.Output: 3 garbage_value (Accessing arr[3] is out of bounds, so the second value may be garbage.) 3. Output: 5 10 15 20 4. Output: 3 5. Output: 1 2 3 4 5 6. Output: 2 7. Output: 30 8. Output: 5 9. Output: 9 10.Output: 50 11.Output: 4 12.Output: -4 13.Output: 5 14.Output: 16 15.Output: 5 10 15 Fix Error Questions (15): 1.Fix: int arr[] = {1, 2, 3}; cout << arr[2]; "
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/Array C++ questions.pdf",
+    "ext": ".pdf",
+    "bytes": 106603,
+    "pages_or_slides": 5,
+    "extracted_words": 1174,
+    "status": "text",
+    "error": "",
+    "preview": "ARRAY These questions cover a variety of array-related topics and should help you to practice and learn C++ array manipulation techniques. Output Questions (15): 1.What will be the output of the following code? int arr[] = {1, 2, 3, 4}; for(int i = 0; i < 4; i++) cout << arr[i] << \" \"; 2. What will the following code print? int arr[3] = {1, 2, 3}; cout << arr[2] << \" \" << arr[3]; 3.What will be the output of the program that uses an enhanced for "
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/C ++(4) _Control_Statements.pptx",
+    "ext": ".pptx",
+    "bytes": 17430075,
+    "pages_or_slides": 15,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "",
+    "preview": ""
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/C++ Programming Exam Review (1).pptx",
+    "ext": ".pptx",
+    "bytes": 1908582,
+    "pages_or_slides": 12,
+    "extracted_words": 499,
+    "status": "text",
+    "error": "",
+    "preview": "C++ Programming Exam Review Comprehensive Q&A Structure | Part I to V Among the following branching statements, which one causes a jump out of these constructs and terminates them? The Correct Answer B. break; The break statement is specifically used to exit from loops (for, while, do-while) and switch-case structures immediately. CONTROL FLOW: QUESTION 11 Which statement provides a way of choosing between a set of alternatives based on the value"
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/C++ Worksheet With answer ExamClass.pdf",
+    "ext": ".pdf",
+    "bytes": 555058,
+    "pages_or_slides": 18,
+    "extracted_words": 700,
+    "status": "text",
+    "error": "",
+    "preview": "Worksheet Part I For each of the problems write a C++ code to perform the required task. First you should do flow chart for each question. 1) Receive a number and determine whether it is odd or even. 2) Obtain two numbers from the keyboard, and determine and display which (if either) is the larger of the two numbers. 3) Receive 3 numbers and display them in ascending order from smallest to largest. 4) Add the numbers from 1 to 100 and display the"
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/C++ workout.pdf",
+    "ext": ".pdf",
+    "bytes": 72990,
+    "pages_or_slides": 3,
+    "extracted_words": 327,
+    "status": "text",
+    "error": "",
+    "preview": "Output Formation (setw) 1.​ Write a program that prints the following as it is Name ​ ​ ​ ​ ​ ID Abel Tesfaye​ ​ ​ ​ UGR/12321/17 Brook Mohammed-Amin​ ​ ​ UGR/12131/17 variables 2.​ Write a program that accepts height and base from the user and calculates the area of the rectangle? 3.​ Write a program that takes an uppercase letter from the user and converts it to the lower case letter, example given ‘A’, your program should about put ‘a’ Functio"
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/C++ worksheet on loop ExamClass.pdf",
+    "ext": ".pdf",
+    "bytes": 680551,
+    "pages_or_slides": 9,
+    "extracted_words": 802,
+    "status": "text",
+    "error": "",
+    "preview": "BY CHARA ZERIHUN Email: charazerihun32@gmail.com C++ program to print all odd numbers from 1 to 100 using a for loop: #include <iostream> using namespace std; int main() { for (int i = 1; i <= 100; i++) { if (i % 2 == 1) { cout << i << \" \"; } } return 0; } // output of this program is: 1 3 5 7 9 11 13 15 17 19 21 23 25 27 29 31 33 35 37 39 41 43 45 47 49 51 53 55 57 59 61 63 65 67 69 71 73 75 77 79 81 83 85 87 89 91 93 95 97 99 BY CHARA ZERIHUN E"
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/C++mid astu ExamClass.pdf",
+    "ext": ".pdf",
+    "bytes": 291228,
+    "pages_or_slides": 4,
+    "extracted_words": 454,
+    "status": "text",
+    "error": "",
+    "preview": "1 | P a g e Adama Science and Technology University School of Engineering Department of Information Technology Comp 234 Mid Exam Time allowed: 1:00 hour Name : _____________________________ ID : ____________ General instructions:  Do not start until instructed to do so!  Make sure that the exam paper contains 10 questions  Do not forget to write your name and ID  Make your handwriting legible For instructor’s use only 30 % 2 | P a g e 1. Defi"
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/CPP exercise1 -worked.pdf",
+    "ext": ".pdf",
+    "bytes": 181798,
+    "pages_or_slides": 12,
+    "extracted_words": 752,
+    "status": "text",
+    "error": "",
+    "preview": "Exercises 1. Write a program which accept temperature in Fahrenheit and print it in centigrade. Solution: 2. Write a program which accepts a character and display its ASCII value. 3. Write a program which accepts a character and display its next character. 4. Write a program which accepts days as integer and display total number of years, months and days in it. for example : If user input as 856 days the output should be 2 years 4 months 6 days. "
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/Ex on loops and array.pdf",
+    "ext": ".pdf",
+    "bytes": 61855,
+    "pages_or_slides": 3,
+    "extracted_words": 260,
+    "status": "text",
+    "error": "",
+    "preview": " Loops (Pattern Printing) 1. Print a right-angled triangle of * with n rows.​ ​ Example for n = 5: * ** *** **** ***** 2. Print an inverted right-angled triangle of *.​ Example for n = 4: **** *** ** * 3. Print a pyramid pattern.​ Example for n = 3: * *** ***** 4. Print a number triangle.​ Example for n = 4: 1 12 123 1234 5. Print a checkerboard pattern of 1 and 0.​ Example for n = 5: 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 6. Print a d"
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/Excellence_file_tutorial.pptx",
+    "ext": ".pptx",
+    "bytes": 1049781,
+    "pages_or_slides": 24,
+    "extracted_words": 1544,
+    "status": "text",
+    "error": "",
+    "preview": "ASTU EXCELLENCE C++ Tutorial C++ Files and Streams Deliverable 2 Understanding the need for permanent data storage in programs Introduction to Files and Streams in C++ Overview of File Stream Objects (ifstream, ofstream, fstream) Common File Stream Functions (open, close, read, write) Reading from and writing to character-based (text) files Difference between standard input/output and file input/output Passing file streams as function arguments u"
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/File in C++ Answer.pdf",
+    "ext": ".pdf",
+    "bytes": 93475,
+    "pages_or_slides": 14,
+    "extracted_words": 2561,
+    "status": "text",
+    "error": "",
+    "preview": "Answer on FIle in C++ QUESTION 1 ANSWER Write a program that creates a file named \"hello.txt\" and writes the text \"Hello, World!\" into it. #include <iostream> #include <fstream> using namespace std; int main() { ofstream outFile(\"hello.txt\"); if (!outFile) { cerr << \"Error creating file!\" << endl; return 1; } outFile << \"Hello, World!\" << endl; outFile.close(); cout << \"File created successfully!\" << endl; return 0; } QUESTION 2 ANSWER Write a pr"
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/File in C++ Questions.pdf",
+    "ext": ".pdf",
+    "bytes": 40848,
+    "pages_or_slides": 2,
+    "extracted_words": 629,
+    "status": "text",
+    "error": "",
+    "preview": "30 FILE HANDLING QUESTIONS - BEGINNER TO MEDIUM QUESTION 1 Write a program that creates a file named \"hello.txt\" and writes the text \"Hello, World!\" into it. QUESTION 2 Write a program that reads the content of \"hello.txt\" and displays it on the screen. QUESTION 3 Write a program that asks the user for their name and age, then saves both to a file called \"userinfo.txt\". QUESTION 4 Write a program that appends \"This is a new line\" to an existing f"
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/File in C++.pdf",
+    "ext": ".pdf",
+    "bytes": 126160,
+    "pages_or_slides": 20,
+    "extracted_words": 2310,
+    "status": "text",
+    "error": "",
+    "preview": "FILE HANDLING IN C++ By Bereket TABLE OF CONTENTS 1. What is File Handling? Why Need It? 2. fstream Library (ifstream, ofstream, fstream) 3. Opening Files (open(), constructor) 4. Checking if File Opened Successfully 5. Writing to Files (<< operator) 6. Reading from Files (>> operator) 7. Reading Line by Line (getline) 8. Reading Character by Character (get()) 9. Append Mode (ios::app) 10. Closing Files (close()) 11. File Position Pointers (seekg"
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/First Round C++ Tutorial.pdf",
+    "ext": ".pdf",
+    "bytes": 1267803,
+    "pages_or_slides": 42,
+    "extracted_words": 1960,
+    "status": "text",
+    "error": "",
+    "preview": "First Round C++ Tutorial Presented By Chala Hiko “Excellence is Our Standard, Community is Our Strength.” Topics To be Covered 1. Functions 2. If Conditions 3. Loops 4. Array 5. Problems 2 Functions  A function is a group of statements that together perform a task.  Any fragments of code that are needed frequently in a program are best candidates to be written as a function.  The reason why we use functions is to aid modularization of a progra"
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/Funcdamentals of Computing  c++.pdf",
+    "ext": ".pdf",
+    "bytes": 5497134,
+    "pages_or_slides": 38,
+    "extracted_words": 1114,
+    "status": "text",
+    "error": "",
+    "preview": "Fundamentals of Programming 2025 2 3 4 5 1 Outline Basic Structure of C++ Program Data Types in c++ Conditions and Controls in c++ Introduction Functions Introduction C++ is a high-performance, efficient, and versatile programming language used in: ✅ Operating Systems: Windows, macOS, Linux Kernel ✅ Game Development: Unreal Engine, Unity (C++ backend) ✅ Embedded Systems: IoT, Robotics, Microcontrollers ✅ AI & Machine Learning: Used in TensorFlow "
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/Fundamentals of Programming (3).pdf",
+    "ext": ".pdf",
+    "bytes": 13128900,
+    "pages_or_slides": 56,
+    "extracted_words": 1093,
+    "status": "text",
+    "error": "",
+    "preview": "FUNDAMENTALS OF PROGRAMMING CSEC_ASTU 01 Outline Outline 1 2 3 4 Array Basics Array Operations Declaring and processing two- dimensional arrays Arrays as Arguments 02 WHAT IS AN ARRAY? An array is a collection of elements of the same data type stored in contiguous memory locations. Example: This means: 5 integers stored together Each element has an index 03 KEY CHARACTERISTICS ✔Same data type ✔ Fixed size ✔ Stored in continuous memory ✔ Fast acce"
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/Lab assign.pdf",
+    "ext": ".pdf",
+    "bytes": 175156,
+    "pages_or_slides": 2,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "",
+    "preview": " "
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/PART_2_POINTERS_├──_What_is_a_pointer_Why_use_it_├──_Pointer_syntax (2).pptx",
+    "ext": ".pptx",
+    "bytes": 213200,
+    "pages_or_slides": 62,
+    "extracted_words": 2647,
+    "status": "text",
+    "error": "",
+    "preview": "ARRAYS & POINTERS IN C++ Complete Guide for First Year Students Pointers [Bereket Ketema] [18/08/2018] POINTERS IN C++ Topics: - What is a pointer? - Pointer syntax and operators - Graphical explanation - Pointer arithmetic - Pointers and arrays - Pointers with functions - Pointer to pointer - Common pitfalls ❓ WHAT IS A POINTER? Why does C++ need them? What does \"memory address\" mean? (Think before we begin) 📍 WHAT IS A POINTER? DEFINITION: A po",
+    "duplicate_group": [
+      "C++/PART_2_POINTERS_├──_What_is_a_pointer_Why_use_it_├──_Pointer_syntax (2).pptx",
+      "C++/PART_2_POINTERS_├──_What_is_a_pointer_Why_use_it_├──_Pointer_syntax.pptx"
+    ]
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/PART_2_POINTERS_├──_What_is_a_pointer_Why_use_it_├──_Pointer_syntax.pptx",
+    "ext": ".pptx",
+    "bytes": 213200,
+    "pages_or_slides": 62,
+    "extracted_words": 2647,
+    "status": "text",
+    "error": "",
+    "preview": "ARRAYS & POINTERS IN C++ Complete Guide for First Year Students Pointers [Bereket Ketema] [18/08/2018] POINTERS IN C++ Topics: - What is a pointer? - Pointer syntax and operators - Graphical explanation - Pointer arithmetic - Pointers and arrays - Pointers with functions - Pointer to pointer - Common pitfalls ❓ WHAT IS A POINTER? Why does C++ need them? What does \"memory address\" mean? (Think before we begin) 📍 WHAT IS A POINTER? DEFINITION: A po",
+    "duplicate_group": [
+      "C++/PART_2_POINTERS_├──_What_is_a_pointer_Why_use_it_├──_Pointer_syntax (2).pptx",
+      "C++/PART_2_POINTERS_├──_What_is_a_pointer_Why_use_it_├──_Pointer_syntax.pptx"
+    ]
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/Pointer in C++ Answer.pdf",
+    "ext": ".pdf",
+    "bytes": 55080,
+    "pages_or_slides": 2,
+    "extracted_words": 158,
+    "status": "text",
+    "error": "",
+    "preview": "ANSWERS TO 30 POINTER QUESTIONS QUESTION 1 ANSWER: 5 QUESTION 2 ANSWER: 20 QUESTION 3 ANSWER: The address of variable a (e.g., 0x7ffee123) printed twice, same address QUESTION 4 ANSWER: 2 QUESTION 5 ANSWER: 150 QUESTION 6 ANSWER: 20 QUESTION 7 ANSWER: 7 QUESTION 8 ANSWER: 4 QUESTION 9 ANSWER: 15 QUESTION 10 ANSWER: 10 QUESTION 11 ANSWER: 8 QUESTION 12 ANSWER: 99 QUESTION 13 ANSWER: 12 QUESTION 14 ANSWER: 6 QUESTION 15 ANSWER: 200 QUESTION 16 ANSW"
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/Pointer in C++ Questions.pdf",
+    "ext": ".pdf",
+    "bytes": 39784,
+    "pages_or_slides": 6,
+    "extracted_words": 581,
+    "status": "text",
+    "error": "",
+    "preview": "Pointer out put praticing questions QUESTION 1 int a = 5; int* p = &a; cout << *p; QUESTION 2 int a = 10; int* p = &a; *p = 20; cout << a; QUESTION 3 int a = 5; int* p = &a; cout << &a << \" \" << p; QUESTION 4 int arr[] = {1, 2, 3}; cout << *(arr + 1); QUESTION 5 int x = 100; int* p = &x; *p = *p + 50; cout << x; QUESTION 6 int arr[] = {10, 20, 30}; int* p = arr; p++; cout << *p; QUESTION 7 int x = 7; int* p = &x; int** q = &p; cout << **q; QUESTI"
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/Practice Questions on C++ Control Flow.pdf",
+    "ext": ".pdf",
+    "bytes": 83827,
+    "pages_or_slides": 5,
+    "extracted_words": 436,
+    "status": "text",
+    "error": "",
+    "preview": "Practice Questions on C++ Control Flow 1. Write a program in C++ to find the first 10 natural numbers 2. Write a program in C++ to find the sum of first 10 natural numbers 3. Write a program in C++ to display n terms of natural number and their sum 4. Write a program in C++ to find the perfect numbers between 1 and 500 5. Write a program in C++ to check whether a number is prime or not. 6. Write a program in C++ to find the factorial of a number."
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/Structure in C++.pdf",
+    "ext": ".pdf",
+    "bytes": 124028,
+    "pages_or_slides": 16,
+    "extracted_words": 2387,
+    "status": "text",
+    "error": "",
+    "preview": "STRUCTURES IN C++ By Bereket TABLE OF CONTENTS 1. What is a Structure? Why Use It? 2. Structure Syntax (struct keyword) 3. Declaring Structure Variables 4. Accessing Members (Dot Operator .) 5. Initializing Structures 6. Arrays of Structures 7. Nested Structures (Structure inside Structure) 8. Pointers to Structures (-> Operator) 9. Passing Structures to Functions 10. Returning Structures from Functions 11. typedef with Structures (brief) 12. Rea"
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/ch1_notes.html",
+    "ext": ".html",
+    "bytes": 39484,
+    "pages_or_slides": 0,
+    "extracted_words": 3037,
+    "status": "text",
+    "error": "",
+    "preview": "Chapter 1 — Introduction to Computing | Exam Notes Exam Notes · Chapter 1 Introduction to Computing & C++ Society and information, computer systems, software, programs, problem-solving, language levels, and the C++ compilation pipeline. 🎓 Undergrad · Year 1 📘 Intro to Programming ⚡ 10 Practice Questions Contents Information Society Computer Systems & Hardware Software & Operating Systems Programs & Programming Problem-Solving Life Cycle Language "
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/ch2_notes (1).html",
+    "ext": ".html",
+    "bytes": 37508,
+    "pages_or_slides": 0,
+    "extracted_words": 2748,
+    "status": "text",
+    "error": "",
+    "preview": "Chapter 2 — C++ Basics | Exam Notes Exam Notes · Chapter 2 C++ Fundamentals Program structure, variables, data types, identifiers, literals, constants, and operators — the vocabulary of every C++ program. 🎓 Undergrad · Year 1 📘 Intro to Programming ⚡ 10 Practice Questions Contents Modular Programs & Structure Preprocessor, Namespace & main() Output, endl & Escape Sequences Comments Variables & Data Types Identifiers & Keywords Literals & Constant"
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/ch3_notes.html",
+    "ext": ".html",
+    "bytes": 39761,
+    "pages_or_slides": 0,
+    "extracted_words": 3111,
+    "status": "text",
+    "error": "",
+    "preview": "Chapter 3 — I/O & Functions | Exam Notes Exam Notes · Chapter 3 Input / Output & Functions Streams and formatting, function anatomy, pass-by-value vs reference, default arguments, overloading, scope, and variable lifetime. 🎓 Undergrad · Year 1 📘 Intro to Programming ⚡ 10 Practice Questions Contents I/O Streams & Header Files cout, cin & Formatting Why Functions Exist Declaration, Definition & Calling Pass by Value vs Reference Default Arguments &"
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/ch4_notes.html",
+    "ext": ".html",
+    "bytes": 43384,
+    "pages_or_slides": 0,
+    "extracted_words": 3304,
+    "status": "text",
+    "error": "",
+    "preview": "Chapter 4 — Control Statements | Exam Notes Exam Notes · Chapter 4 Control Statements Branching with if-else and switch, looping with while/for/do-while, nested loops, break, and continue. 🎓 Undergrad · Year 1 📘 Intro to Programming ⚡ 10 Practice Questions Contents Conditions & Relational Operators Logical Operators if-else & Compound Statements Nested if & if-else Chain The switch Statement Loop Fundamentals while & for Loops do-while, Nested Lo"
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/ch5_notes (1).html",
+    "ext": ".html",
+    "bytes": 46941,
+    "pages_or_slides": 0,
+    "extracted_words": 3603,
+    "status": "text",
+    "error": "",
+    "preview": "Chapter 5 — Arrays & Pointers | Exam Notes Exam Notes · Chapter 5 Arrays & Pointers Composite types, 1D/2D arrays, initialization, array-as-function-argument, addresses, pointer variables, pointer arithmetic, and passing addresses. 🎓 Undergrad · Year 1 📘 Intro to Programming ⚡ 10 Practice Questions Contents Composite Types & Arrays 1D Array — Declaration & Indexing Array Initialization Processing Arrays with Loops Two-Dimensional Arrays Arrays as"
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/ch6_notes (1).html",
+    "ext": ".html",
+    "bytes": 48232,
+    "pages_or_slides": 0,
+    "extracted_words": 3498,
+    "status": "text",
+    "error": "",
+    "preview": "Chapter 6 — Files & Streams | Exam Notes Exam Notes · Chapter 6 C++ Files & Streams File types, stream objects, opening/closing, reading/writing text files, sequential vs random access, seekg/tellg, and passing streams to functions. 🎓 Undergrad · Year 1 📘 Intro to Programming ⚡ 10 Practice Questions Contents Files & Why They Exist Stream Objects — ifstream, ofstream, fstream Opening & Closing Files Writing to a Text File Reading from a Text File "
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/chapter7.html",
+    "ext": ".html",
+    "bytes": 57084,
+    "pages_or_slides": 0,
+    "extracted_words": 4209,
+    "status": "text",
+    "error": "",
+    "preview": "Chapter 7 — Structures & Linked Lists | Exam Notes Exam Notes · Chapter 7 Structures & Linked Lists User-defined types, struct declaration & initialization, member access, arrays of structs, structs as function arguments, pointer-to-struct, and singly linked lists. 🎓 Undergrad · Year 1 📘 Intro to Programming ⚡ 10 Practice Questions 🔗 Final Exam Chapter Contents Why Structures Exist Declaring a Structure Declaring Variables & Initialization Access"
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/photo_10_2026-12-05_01-13-09.jpg",
+    "ext": ".jpg",
+    "bytes": 144109,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/photo_11_2026-12-05_01-13-09.jpg",
+    "ext": ".jpg",
+    "bytes": 75700,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/photo_12_2026-12-05_01-13-09.jpg",
+    "ext": ".jpg",
+    "bytes": 77481,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/photo_13_2026-12-05_01-13-09.jpg",
+    "ext": ".jpg",
+    "bytes": 99762,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/photo_14_2026-12-05_01-13-09.jpg",
+    "ext": ".jpg",
+    "bytes": 93122,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/photo_15_2026-12-05_01-13-09.jpg",
+    "ext": ".jpg",
+    "bytes": 103101,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/photo_16_2026-12-05_01-13-09.jpg",
+    "ext": ".jpg",
+    "bytes": 110406,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/photo_17_2026-12-05_01-13-09.jpg",
+    "ext": ".jpg",
+    "bytes": 140824,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/photo_18_2026-12-05_01-13-09.jpg",
+    "ext": ".jpg",
+    "bytes": 139241,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/photo_19_2026-12-05_01-13-09.jpg",
+    "ext": ".jpg",
+    "bytes": 114635,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/photo_1_2026-12-05_01-13-09.jpg",
+    "ext": ".jpg",
+    "bytes": 69996,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/photo_20_2026-12-05_01-13-09.jpg",
+    "ext": ".jpg",
+    "bytes": 165181,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/photo_21_2026-12-05_01-13-09.jpg",
+    "ext": ".jpg",
+    "bytes": 148009,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/photo_2_2026-12-05_01-13-09.jpg",
+    "ext": ".jpg",
+    "bytes": 25287,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/photo_3_2026-12-05_01-13-09.jpg",
+    "ext": ".jpg",
+    "bytes": 69374,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/photo_4_2026-12-05_01-13-09.jpg",
+    "ext": ".jpg",
+    "bytes": 58006,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/photo_5_2026-12-05_01-13-09.jpg",
+    "ext": ".jpg",
+    "bytes": 120967,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/photo_6_2026-12-05_01-13-09.jpg",
+    "ext": ".jpg",
+    "bytes": 149226,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/photo_7_2026-12-05_01-13-09.jpg",
+    "ext": ".jpg",
+    "bytes": 66811,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/photo_8_2026-12-05_01-13-09.jpg",
+    "ext": ".jpg",
+    "bytes": 58164,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/photo_9_2026-12-05_01-13-09.jpg",
+    "ext": ".jpg",
+    "bytes": 74439,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/╔══════════════════════════════════════════════════════════════╗ (2).pptx",
+    "ext": ".pptx",
+    "bytes": 244014,
+    "pages_or_slides": 87,
+    "extracted_words": 3407,
+    "status": "text",
+    "error": "",
+    "preview": "ARRAYS & POINTERS IN C++ Complete Guide for First Year Students Arrays [Bereket Ketema] [18/08/2018] WHAT WE WILL COVER TODAY PART 1: ARRAYS What is an array? Why use it? Array syntax (declaration & initialization) Accessing array elements (indexing) Array memory & address concept Input/output with loops Built-in array functions (begin, end, size) Arrays with functions Common array operations (sum, max, min, search, reverse, copy) Common pitfalls",
+    "duplicate_group": [
+      "C++/╔══════════════════════════════════════════════════════════════╗ (2).pptx",
+      "C++/╔══════════════════════════════════════════════════════════════╗.pptx"
+    ]
+  },
+  {
+    "subject": "cpp",
+    "file": "C++/╔══════════════════════════════════════════════════════════════╗.pptx",
+    "ext": ".pptx",
+    "bytes": 244014,
+    "pages_or_slides": 87,
+    "extracted_words": 3407,
+    "status": "text",
+    "error": "",
+    "preview": "ARRAYS & POINTERS IN C++ Complete Guide for First Year Students Arrays [Bereket Ketema] [18/08/2018] WHAT WE WILL COVER TODAY PART 1: ARRAYS What is an array? Why use it? Array syntax (declaration & initialization) Accessing array elements (indexing) Array memory & address concept Input/output with loops Built-in array functions (begin, end, size) Arrays with functions Common array operations (sum, max, min, search, reverse, copy) Common pitfalls",
+    "duplicate_group": [
+      "C++/╔══════════════════════════════════════════════════════════════╗ (2).pptx",
+      "C++/╔══════════════════════════════════════════════════════════════╗.pptx"
+    ]
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/CSEg2101_DSA_Ch1_to_Ch3_Study_Note_v3.docx",
+    "ext": ".docx",
+    "bytes": 45689,
+    "pages_or_slides": 0,
+    "extracted_words": 6668,
+    "status": "text",
+    "error": "",
+    "preview": "CSEg2101: Data Structures and Algorithms Chapters 1 to 3 Study Note (Intro, Complexity, Search, Sort & Linked Lists) Complete exam-focused study note for Chapters 1, 2, and 3, written in tutor style with downward step-by-step solutions, verified maths, and past-exam traps flagged. Course: CSEg2101 Data Structures and Algorithms (Adama Science and Technology University) Built from: Chapter 1–3 lecture slides and PDFs, Lecture 1 Q&A, Flowchart Prac"
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/Chapter 1-Introduction part 1.pdf",
+    "ext": ".pdf",
+    "bytes": 515424,
+    "pages_or_slides": 53,
+    "extracted_words": 2940,
+    "status": "text",
+    "error": "",
+    "preview": "CHAPTER 1 INTRODUCTION DATA STRUCTURE AND ALGORITHM 1 Data Structure and Algorithm CONTENTS  Data structure definition,  ADT,  Classification of Data structures,  Array revision, pointer revision,  Algorithm definition,  properties of algorithms,  expressing algorithms (natural language, flowchart, pseudocodes),  Algorithm complexity analysis (operation count, big-O, theta, omega), best case analysis, worst case analysis, average case ana"
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/Chapter 1-Introduction part 2.pptx",
+    "ext": ".pptx",
+    "bytes": 446067,
+    "pages_or_slides": 32,
+    "extracted_words": 2227,
+    "status": "text",
+    "error": "",
+    "preview": "Chapter 1 part 2 Introduction Data Structure and Algorithm 1 Data Structure and Algorithm Pseudocode Informal language used to present algorithms. Pretty close to English but precise enough for a computing agent to carry out. High-level description of an algorithm More structured than English prose Less detailed than a program Preferred notation for describing algorithms Hides program design issues Data Structure and Algorithm 3 header Algorithm "
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/Chapter 2 Simple Searching and Sorting.pdf",
+    "ext": ".pdf",
+    "bytes": 940705,
+    "pages_or_slides": 33,
+    "extracted_words": 2330,
+    "status": "text",
+    "error": "",
+    "preview": "CHAPTER 2 SIMPLE SEARCHING AND SORTING ALGORITHMS DATA STRUCTURE AND ALGORITHM 1 Data Structure and Algorithm CONTENT  Searching algorithms  Linear Search  Binary Search,  Sorting algorithms  Bubble sort  Insertion sort  Selection sort DATA STRUCTURE AND ALGORITHM 2 SEARCHING ALGORITHMS  One of the most common and time consuming tasks in computer science is the retrieval of target information from huge data.  Searching is the process of "
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/Chapter 4 STACK.pdf",
+    "ext": ".pdf",
+    "bytes": 1240294,
+    "pages_or_slides": 55,
+    "extracted_words": 3412,
+    "status": "text",
+    "error": "",
+    "preview": "CHAPTER 4 DATA STRUCTURES AND ALGORITHMS DATA STRUCTURE AND ALGORITHM 1 Stack Data Structure CONTENTS  Stack Definition,  Stack Operations,  Stack Implementation  using array,  using linked lists,  Applications of Stacks,  Polish Notation and Expression Conversion  infix, postfix and prefix expressions using stack,  Recursive Functions DATA STRUCTURE AND ALGORITHM 2 4.1. STACK  A stack is a list with the restriction that insertions and "
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/Chapter 6 TREE.pdf",
+    "ext": ".pdf",
+    "bytes": 1906964,
+    "pages_or_slides": 67,
+    "extracted_words": 5031,
+    "status": "text",
+    "error": "",
+    "preview": "CHAPTER 6 DATA STRUCTURES AND ALGORITHMS DATA STRUCTURE AND ALGORITHM 1 Tree Data Structure CONTENTS  Tree Data Structure:  Definition of tree,  Basic terminologies,  Types of trees:-  n-ary tree, Binary tree, BST, AVL tree, full BT, complete BT ,Balanced BT .  Basic operations on tree,  Tree traversal methods:  in-order, pre-order, post-order  Heap data Structure:- definition, creation, insertion, update, deletion, print etc. Examples o"
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/Chapter06 - Trees.pdf",
+    "ext": ".pdf",
+    "bytes": 1073784,
+    "pages_or_slides": 39,
+    "extracted_words": 2018,
+    "status": "text",
+    "error": "",
+    "preview": "1 Chapter 06 Trees Data Structures and Algorithms 2 Objectives Trees Basic concepts Tree traversal Binary tree Binary search tree Properties and its operations Implementation 3 Tree A tree T is a collection of nodes T can be empty (recursive definition) If not empty, a tree T consists of a (distinguished) node r (the root), and zero or more nonempty subtrees T1, T2, ...., Tk, each of whose roots are connected by a directed edge from r"
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/DSA 2016 Mid Exam Readymade.pdf",
+    "ext": ".pdf",
+    "bytes": 132090,
+    "pages_or_slides": 4,
+    "extracted_words": 1128,
+    "status": "text",
+    "error": "",
+    "preview": "Adama Science and Technology University (ASTU) The School of EE & Computing, Department of Computing Data Structures and Algorithms (DSA) Mid-Exam Max. Pts: Date : 2016 E.C. (2023 G.C.) Time Allowed : hrs. Name ID.Number Collage Section General Instructions: Check that this exam has 3 parts and 4 pages including cover page. Write your full Name and identification card number on the space provided. If you need more space for answers, use back page"
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/DSA Chapter 3 - Linked List.ppt",
+    "ext": ".ppt",
+    "bytes": 12218368,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "legacy .ppt requires conversion/LibreOffice or OCR",
+    "preview": ""
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/DSA Chapter 7 - Graphs.pdf",
+    "ext": ".pdf",
+    "bytes": 628128,
+    "pages_or_slides": 71,
+    "extracted_words": 3199,
+    "status": "text",
+    "error": "",
+    "preview": "1 CHAPTER 07- GRAPHS DATA STRUCTURES AND ALGORITHMS 2 WHAT IS A GRAPH? A graph G = (V,E) is composed of: V: set of vertices E: set of edges connecting the vertices in V An edge e = (u,v) is a pair of vertices Example: a b c d e V= {a,b,c,d,e} E= {(a,b),(a,c),(a,d), (b,e),(c,d),(c,e), (d,e)} 3 APPLICATIONS electronic circuits networks (roads, flights, communications) CS16 LAX JFK LAX DFW STL HNL FTL 4 TERMINOLOGY: ADJACENT AND INCIDENT If (v"
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/DSA Final (2).pdf",
+    "ext": ".pdf",
+    "bytes": 1048602,
+    "pages_or_slides": 7,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "",
+    "preview": " ",
+    "duplicate_group": [
+      "Dsa/DSA Final (2).pdf",
+      "Dsa/DSA Final.pdf"
+    ]
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/DSA Final.pdf",
+    "ext": ".pdf",
+    "bytes": 1048602,
+    "pages_or_slides": 7,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "",
+    "preview": " ",
+    "duplicate_group": [
+      "Dsa/DSA Final (2).pdf",
+      "Dsa/DSA Final.pdf"
+    ]
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/DSA Sample Question and Answer (2).pdf",
+    "ext": ".pdf",
+    "bytes": 462465,
+    "pages_or_slides": 4,
+    "extracted_words": 1621,
+    "status": "text",
+    "error": "",
+    "preview": "DATA STRUCTURES AND ALGORITHM Sample Q & A Page 1 Sample Questions with their answers: 1) What is an Abstraction? Abstraction means hiding the implementation detail for simplicity. It is a good programming practice to keep implementation and interface independent. Abstraction allows doing the same. We do not need to change interface, if we are going to change the implementation 2) What is an Abstract Class? A class is said to be abstract when it "
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/DSA Worksheet -Two-2017EC.pdf",
+    "ext": ".pdf",
+    "bytes": 631260,
+    "pages_or_slides": 2,
+    "extracted_words": 831,
+    "status": "text",
+    "error": "",
+    "preview": "ASTU, Department of CSE Page 1 of 2 A d a m a Sc i e nc e a n d T ec h n o l o g y U n i v e r s it y College of Electrical Engineering and Computing Department of Computer Science and Engineering Data Structures and Algorithms Worksheet Two 1. Arrange the following expressions by growth rate from slowest to fastest. 4n2 log3n n! 3n 20n 2 log2 n n2=3 2. i. Suppose that a particular algorithm has time complexity T(n) = 3 x 2n, and that executing a"
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/DSA Worksheet-Three-2017EC.pdf",
+    "ext": ".pdf",
+    "bytes": 760349,
+    "pages_or_slides": 2,
+    "extracted_words": 751,
+    "status": "text",
+    "error": "",
+    "preview": "Adama Science and Technology University College of Electrical Engineering and Computing 1 | D S A – W o r k s h e e t 3 ( 2 0 1 7 E . C ) Data Structure Algorithms Worksheet-3 Part – 1: ADT Specification and Implementation Hawassa University Library needs automated system that manages the purchase of books. Every book has ISBN, Author, Title, Publisher, Publishing Date, and Number of pages, and Total Quantity. The routine operations commonly done"
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/DSA Worksheet.pdf",
+    "ext": ".pdf",
+    "bytes": 316773,
+    "pages_or_slides": 5,
+    "extracted_words": 929,
+    "status": "text",
+    "error": "",
+    "preview": "Adama Science and Technology University College of Electrical Engineering and Computing Data Structure Algorithms Worksheet-1 Part – 1: Complexity Questions 1. a) What are Data Structures? Explain with an example. b) What are Primitive/Primary Data Structures? Give examples. c) What is an Abstract Data Type (ADT)? Explain with an example. d) What is an Algorithm? Describe its properties with examples. e) Discuss the different ways of representing"
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/DSA worksheet One-2017EC.pdf",
+    "ext": ".pdf",
+    "bytes": 543413,
+    "pages_or_slides": 2,
+    "extracted_words": 802,
+    "status": "text",
+    "error": "",
+    "preview": "Adama Science and Technology University College of Electrical Engineering and Computing Department of Computer Science and Engineering CSEg 2101: Data Structure and Algorithms Worksheet I 1. Discuss the following with example a. Data structures b. Primitive/Primary Data structures c. Abstract Data Type d. Algorithm and its properties. e. Discuss different ways of representing algorithms f. Empirical Analysis of Algorithms g. Theoretical Approach "
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/DSA_MidExam_2023_AnsweKeys.pdf",
+    "ext": ".pdf",
+    "bytes": 897657,
+    "pages_or_slides": 7,
+    "extracted_words": 1625,
+    "status": "text",
+    "error": "",
+    "preview": "Page 1 of 7 Adama Science and Technology University School of Electrical Engineering and Computing Department of Computer Science and Engineering Data Structures and Algorithms (CSE - 2101) 2nd Year Students (Midterm Exam) Date: March 16, 2023 Time Allotted: 1:45 hours Max. Mark: 30% Full Name ______________________________________________ ID No _____________________________ Section/Group ________ General Direction Do not turn this page until you"
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/DSA_Worksheet_2023.pdf",
+    "ext": ".pdf",
+    "bytes": 774860,
+    "pages_or_slides": 8,
+    "extracted_words": 1963,
+    "status": "text",
+    "error": "",
+    "preview": "1 | P a g e ADAMA SCIENCE AND TECHNOLOGY UNIVERSITY School of Electrical Engineering and Computing Computer Science & Engineering Department Data Structure and Algorithm Worksheet Part I. Write the answer of the following questions accordingly 1. There is an array of non-negative integers. A second array is formed by shuffling the elements of the first array and deleting a random element. Given these two arrays, write a function/an algorithm to f"
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/II-YEAR-III-SEM-CS8351-DATA-STRUCTURES.pdf",
+    "ext": ".pdf",
+    "bytes": 615282,
+    "pages_or_slides": 32,
+    "extracted_words": 8999,
+    "status": "text",
+    "error": "",
+    "preview": " JEPPIAAR ENGINEERING COLLEGE DEPARTMENT OF COMPUTER SCIENCE & ENGINEERING CS8351– DATA STRUCTURES Question Bank II YEAR A & B / BATCH : 2017 -21 Vision of Institution To build Jeppiaar Engineering College as an Institution of Academic Excellence in Technical education and Management education and to become a World Class University. Mission of Institution M1 To excel in teaching and ​learning, research and innovation by promoting the principles o"
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/Sample-exam-1-solutions.pdf",
+    "ext": ".pdf",
+    "bytes": 1029957,
+    "pages_or_slides": 14,
+    "extracted_words": 2255,
+    "status": "text",
+    "error": "",
+    "preview": " Exam, DAT038/TDA417 ​(with solutions) Data structures and algorithms Sample exam, 2019-12-16 There will be ​6 basic questions​, and​ 3 advanced questions​, and​ two points per question​. So, the highest possible mark is 18 in total, of which 12 on the basic questions and 6 on the advanced questions. Here is what you need to do to get each grade: ● To pass the course, you must get 8 out of 12 on the basic questions. ● To get a four, you must get "
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/Stack Lab.pptx",
+    "ext": ".pptx",
+    "bytes": 541344,
+    "pages_or_slides": 14,
+    "extracted_words": 552,
+    "status": "text",
+    "error": "",
+    "preview": "Stack Lab Manual Outline Stack Implementation using array Stack Implementation using Linked List Application of Stack Infix to Postfix expression Stack A stack is a list with the restriction that insertions and deletions can be performed in only one position, namely, the end of the list, called the top. A stack is also an Abstract Data Type (ADT), commonly used in most programming languages. It is named stack as it behaves like a real-world stack"
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/answers.2013.pdf",
+    "ext": ".pdf",
+    "bytes": 230648,
+    "pages_or_slides": 13,
+    "extracted_words": 2367,
+    "status": "text",
+    "error": "",
+    "preview": " Algorithms & Data Structures (M): Questions and Answers: Spring 2013 Duration: 120 minutes. Rubric: Answer any three questions. Total 60 marks. 1. (a) Box 1 shows the array quick-sort algorithm. Illustrate its behaviour as it sorts the following array of numbers: Your illustration must show the contents of the array, and the value of p, after step 1.1, after step 1.2, and after step 1.3. Assume that step 1.1 takes a[left] as the pivot, and does "
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/chapter 5 queue.pdf",
+    "ext": ".pdf",
+    "bytes": 682556,
+    "pages_or_slides": 23,
+    "extracted_words": 1708,
+    "status": "text",
+    "error": "",
+    "preview": "CHAPTER 5 DATA STRUCTURES AND ALGORITHMS DATA STRUCTURE AND ALGORITHM 1 Queue Data Structure CONTENTS  Queue definition,  Operations on queue,  Queue implementation  Using array,  Using linked lists,  Circular queue,  Priority queue  Applications, DATA STRUCTURE AND ALGORITHM 2 5.1. QUEUE  A queue is a list in which insertions are permitted only at one end of the list called its rear/tail, and all deletions are constrained to the other e"
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/exam.pdf",
+    "ext": ".pdf",
+    "bytes": 122731,
+    "pages_or_slides": 9,
+    "extracted_words": 1995,
+    "status": "text",
+    "error": "",
+    "preview": "Data Structures and Algorithms Practice Exam Introduction The Data Structures and Algorithms portion of the Masters Comprehensive Exam (MCE) represents approximately 1/3 of the exam. The DS&A portion emphasizes basic knowledge and reasoning over in-depth problem analysis, since it has over 30 questions, and the entire comprehensive exam lasts for three hours. Taking the exam Since the MCE lasts for three hours, this leaves about one hour to compl"
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/photo_15_2026-12-05_01-19-32.jpg",
+    "ext": ".jpg",
+    "bytes": 136927,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/photo_16_2026-12-05_01-19-32.jpg",
+    "ext": ".jpg",
+    "bytes": 96550,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/photo_17_2026-12-05_01-19-32.jpg",
+    "ext": ".jpg",
+    "bytes": 131624,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/photo_18_2026-12-05_01-19-32.jpg",
+    "ext": ".jpg",
+    "bytes": 131352,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/photo_19_2026-12-05_01-19-32.jpg",
+    "ext": ".jpg",
+    "bytes": 106407,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": "",
+    "duplicate_group": [
+      "Dsa/photo_19_2026-12-05_01-19-32.jpg",
+      "Dsa/photo_20_2026-12-05_01-19-32.jpg"
+    ]
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/photo_1_2026-12-05_01-19-32.jpg",
+    "ext": ".jpg",
+    "bytes": 107049,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/photo_20_2026-12-05_01-19-32.jpg",
+    "ext": ".jpg",
+    "bytes": 106407,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": "",
+    "duplicate_group": [
+      "Dsa/photo_19_2026-12-05_01-19-32.jpg",
+      "Dsa/photo_20_2026-12-05_01-19-32.jpg"
+    ]
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/photo_21_2026-12-05_01-19-32.jpg",
+    "ext": ".jpg",
+    "bytes": 98911,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/photo_2_2026-12-05_01-19-32.jpg",
+    "ext": ".jpg",
+    "bytes": 150600,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/photo_3_2026-12-05_01-19-32.jpg",
+    "ext": ".jpg",
+    "bytes": 114320,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/photo_4_2026-12-05_01-19-32.jpg",
+    "ext": ".jpg",
+    "bytes": 115602,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": "",
+    "duplicate_group": [
+      "Dsa/photo_4_2026-12-05_01-19-32.jpg",
+      "Dsa/photo_5_2026-12-05_01-19-32.jpg"
+    ]
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/photo_5_2026-12-05_01-19-32.jpg",
+    "ext": ".jpg",
+    "bytes": 115602,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": "",
+    "duplicate_group": [
+      "Dsa/photo_4_2026-12-05_01-19-32.jpg",
+      "Dsa/photo_5_2026-12-05_01-19-32.jpg"
+    ]
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/photo_6_2026-12-05_01-19-32.jpg",
+    "ext": ".jpg",
+    "bytes": 149203,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  },
+  {
+    "subject": "dsa",
+    "file": "Dsa/photo_7_2026-12-05_01-19-32.jpg",
+    "ext": ".jpg",
+    "bytes": 155688,
+    "pages_or_slides": 0,
+    "extracted_words": 0,
+    "status": "needs_ocr_or_conversion",
+    "error": "image requires OCR/vision inspection",
+    "preview": ""
+  }
+]

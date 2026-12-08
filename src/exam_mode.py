@@ -66,6 +66,8 @@ For mixed examinations, use a meaningful variety of question types
 and difficulty levels. Do not make the entire examination simple
 multiple-choice recall questions.
 
+
+
 OUTPUT REQUIREMENTS:
 Return ONLY valid JSON. No Markdown fences or additional commentary.
 
@@ -78,6 +80,7 @@ Use this exact structure:
       "id": 1,
       "type": "mcq",
       "question": "Original examination question",
+      "code": "",
       "options": {
         "A": "Option A",
         "B": "Option B",
@@ -87,9 +90,26 @@ Use this exact structure:
       "correct_answer": "B",
       "explanation": "Explain the correct reasoning.",
       "marks": 2
+    },
+    {
+      "id": 2,
+      "type": "code_tracing",
+      "question": "What is the output of this code?",
+      "code": "x = 5\nprint(x + 2)",
+      "options": [],
+      "correct_answer": "7",
+      "explanation": "The program prints 7.",
+      "marks": 1
     }
   ]
 }
+
+CODE-TRACING REQUIREMENTS:
+1. Every code_tracing question MUST include its complete code snippet in the separate "code" field.
+2. The "question" field must contain the question about the code.
+3. For questions that do not require code, set "code" to an empty string.
+4. Never ask students to trace code without providing the code.
+5. Ensure the correct_answer matches the supplied code.
 
 FINAL RULES:
 1. Generate exactly the requested number of questions.
@@ -183,15 +203,16 @@ def normalize_exam(exam, subject, topic, question_type):
             detected_type = "short_answer"
 
         question = {
-            "id": q.get("id", index),
-            "type": detected_type,
-            "question": q.get("question", ""),
-            "options": options,
-            "correct_answer": answer,
-            "explanation": q.get("explanation", ""),
-            "marks": q.get("marks", 1),
-            "source": q.get("source", [])
-        }
+    "id": q.get("id", index),
+    "type": detected_type,
+    "question": q.get("question", ""),
+    "code": q.get("code", q.get("code_snippet", q.get("snippet", ""))),
+    "options": options,
+    "correct_answer": answer,
+    "explanation": q.get("explanation", ""),
+    "marks": q.get("marks", 1),
+    "source": q.get("source", [])
+}
 
         normalized_questions.append(question)
 
