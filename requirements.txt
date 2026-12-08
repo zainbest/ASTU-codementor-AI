@@ -1,0 +1,23 @@
+# Core RAG and vector database
+llama-index-core>=0.12,<0.15
+llama-index-vector-stores-chroma>=0.4,<0.7
+llama-index-embeddings-huggingface>=0.5,<0.7
+chromadb>=0.6,<2.0
+sentence-transformers>=3.0,<6.0
+
+# Document extraction
+PyMuPDF>=1.24,<2.0
+python-docx>=1.1,<2.0
+python-pptx>=1.0,<2.0
+beautifulsoup4>=4.12,<5.0
+pypdf>=5.0,<7.0
+
+# Configuration and app (later milestones)
+python-dotenv>=1.0,<2.0
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30,<1.0
+streamlit>=1.40,<2.0
+pytesseract>=0.3.13,<1.0
+Pillow>=10.0,<13.0
+
+openai>=1.68,<3.0

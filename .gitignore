@@ -1,0 +1,19 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+storage/
+chroma_db/
+.pytest_cache/
+
+# Course materials remain local; do not redistribute uploaded exam/course files.
+data/raw/
+
+# Local backups
+*.backup
+*.before_*
+
+# Local reports and temporary extracted files
+reports/
+{data/
