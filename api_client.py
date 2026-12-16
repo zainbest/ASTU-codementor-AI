@@ -78,3 +78,16 @@ def grade_exam_api(exam, answers):
             "answers": answers,
         },
     )
+def agent_chat(
+    message,
+    subject="dsa",
+    conversation_history=None,
+):
+    return _post(
+        "/api/agent/chat",
+        {
+            "message": message,
+            "subject": subject,
+            "conversation_history": conversation_history or [],
+        },
+    )

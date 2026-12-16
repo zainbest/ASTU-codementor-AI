@@ -22,3 +22,22 @@ data/raw/
 # Private deployment database
 chroma_backup*.zip
 chroma_export/
+
+# Local databases and runtime data
+storage/
+*.sqlite3
+*.db
+
+# Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Local backups and inspection archives
+backup_before_*/
+frontend_backup_*/
+*_inspection.zip
+
+# Environment files
+.env.*
+!.env.example

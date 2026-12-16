@@ -2,7 +2,7 @@ import inspect
 import base64
 import streamlit as st
 
-from api_client import ask_learning, generate_exam_api, grade_exam_api
+from api_client import ask_learning, generate_exam_api, grade_exam_api, agent_chat
 
 # Uploaded language and DSA logos (embedded for reliable local rendering)
 LOGO_PYTHON = "data:image/webp;base64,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"
@@ -372,6 +372,23 @@ hr { border-color: #e7edf7; }
     .hero-art { opacity: .22; right: -35px; }
     .hero h1 { font-size: 2.35rem; }
 }
+/* AI Agent Chat Input Visibility Fix */
+[data-testid="stChatInput"] textarea {
+    color: #1e293b !important;
+    -webkit-text-fill-color: #1e293b !important;
+    caret-color: #2563eb !important;
+    background-color: #ffffff !important;
+}
+
+[data-testid="stChatInput"] textarea::placeholder {
+    color: #64748b !important;
+    -webkit-text-fill-color: #64748b !important;
+    opacity: 1 !important;
+}
+
+[data-testid="stChatInput"] {
+    background-color: #ffffff !important;
+}
 </style>
 """, unsafe_allow_html=True)
 
@@ -388,6 +405,8 @@ DEFAULTS = {
     "learning_answer": None,
     "learning_sources": [],
     "exam_answers": {},
+    "agent_history": [],
+    "agent_error": None,
 }
 for key, value in DEFAULTS.items():
     if key not in st.session_state:
@@ -544,7 +563,7 @@ def navigate(page):
 # TOP NAVIGATION
 # =========================================================
 
-nav_left, nav_mid, nav_right = st.columns([2.5, 4, 2.2], vertical_alignment="center")
+nav_left, nav_mid, nav_right = st.columns([2.2, 5.6, 2.2], vertical_alignment="center")
 
 with nav_left:
     st.markdown(
@@ -553,14 +572,15 @@ with nav_left:
     )
 
 with nav_mid:
-    nav_cols = st.columns(3)
-    nav_pages = ["Home", "Learning Mode", "Examination Mode"]
+    nav_cols = st.columns(4)
+    nav_pages = ["Home", "Learning Mode", "Examination Mode", "AI Agent"]
     for col, page in zip(nav_cols, nav_pages):
         with col:
             button_label = {
                 "Home": "⌂  Home",
-                "Learning Mode": "📘  Learning",
-                "Examination Mode": "📝  Examination",
+                "Learning Mode": "👨🏼‍🎓  Learning",
+                "Examination Mode": "⏱️ Examination",
+                "AI Agent": "🧑🏼‍💻  AI Agent",
             }[page]
             if st.button(
                 button_label,
@@ -1111,6 +1131,128 @@ elif st.session_state.page == "Examination Mode":
                     st.session_state.exam_answers = {}
                     st.rerun()
 
+    st.markdown("""
+    <div class="footer">
+      Practice consistently. Understand deeply. Improve continuously.
+    </div>
+    """, unsafe_allow_html=True)
+# =========================================================
+# EXAMINATION MODE
+# =========================================================
+elif st.session_state.page == "AI Agent":
+
+    subject_label = current_subject_label()
+
+    st.markdown("""
+    <section class="hero" style="min-height:220px;padding-top:35px;padding-bottom:35px;">
+      <div class="hero-content">
+        <div class="hero-kicker">YOUR INTELLIGENT STUDY ASSISTANT</div>
+        <h1 style="font-size:2.7rem;">Meet your AI Agent.</h1>
+        <p>Ask questions, explore concepts, and get answers grounded in your ASTU course materials.</p>
+      </div>
+    </section>
+    """, unsafe_allow_html=True)
+
+    st.markdown("### AI Agent Chat")
+
+    st.caption(
+        f"Currently studying: **{subject_label}** · "
+        "The agent can search your course materials when answering."
+    )
+
+    top_left, top_right = st.columns([5, 1])
+
+    with top_left:
+        st.markdown("#### Conversation")
+
+    with top_right:
+        if st.button("🗑️ Clear", use_container_width=True):
+            st.session_state.agent_history = []
+            st.session_state.agent_error = None
+            st.rerun()
+
+    # Display previous messages
+    for message in st.session_state.agent_history:
+
+        role = message.get("role", "assistant")
+        content = message.get("content", "")
+
+        with st.chat_message(role):
+            st.markdown(content)
+
+            # Show the tools used by the agent
+            tool_trace = message.get("tool_trace", [])
+
+            if tool_trace:
+                with st.expander("🔎 Agent activity"):
+                    for activity in tool_trace:
+                        st.markdown(
+                            f"**Tool:** `{activity.get('tool', 'Unknown')}`"
+                        )
+                        st.markdown(
+                            f"**Status:** {activity.get('status', 'Unknown')}"
+                        )
+                        st.caption(activity.get("summary", ""))
+
+    # Display errors, if any
+    if st.session_state.agent_error:
+        st.error(st.session_state.agent_error)
+
+    # Chat input
+    prompt = st.chat_input(
+        "Ask your AI Agent about Python, C++, or DSA..."
+    )
+
+    if prompt:
+
+        # Preserve previous conversation for the agent
+        previous_history = [
+            {
+                "role": item.get("role"),
+                "content": item.get("content", ""),
+            }
+            for item in st.session_state.agent_history
+        ]
+
+        # Display and store the user's new message
+        st.session_state.agent_history.append({
+            "role": "user",
+            "content": prompt,
+        })
+
+        st.session_state.agent_error = None
+
+        try:
+            with st.spinner("AI Agent is thinking..."):
+
+                response = agent_chat(
+                    message=prompt,
+                    subject=st.session_state.subject,
+                    conversation_history=previous_history,
+                )
+
+            if not response.get("success"):
+                raise RuntimeError(
+                    response.get("detail", "The AI Agent request failed.")
+                )
+
+            result = response.get("result", {})
+
+            answer = result.get(
+                "answer",
+                "The agent did not return an answer."
+            )
+
+            st.session_state.agent_history.append({
+                "role": "assistant",
+                "content": answer,
+                "tool_trace": result.get("tool_trace", []),
+            })
+
+        except Exception as exc:
+            st.session_state.agent_error = str(exc)
+
+        st.rerun()
     st.markdown("""
     <div class="footer">
       Practice consistently. Understand deeply. Improve continuously.
